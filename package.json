@@ -1,0 +1,45 @@
+{
+  "name": "ai-video-kit",
+  "version": "0.1.0",
+  "description": "Building blocks for AI video generation apps: model price table and cost estimates, a credit ledger with reserve/commit/refund, and an async video job runner with pluggable providers.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.ts",
+    "example": "node examples/quickstart.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "ai-video",
+    "video-generation",
+    "seedance",
+    "kling",
+    "wan",
+    "credits",
+    "billing",
+    "pricing",
+    "job-queue"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
